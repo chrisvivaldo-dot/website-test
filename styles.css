@@ -1,0 +1,54 @@
+body{
+    font-family: Roboto;
+    display: flex;
+    flex-direction: column;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+ul{
+    list-style-type: none;
+}
+
+button{
+    cursor: pointer;
+    background-color: #3882F6;
+}
+
+.header,
+.description,
+.footer{
+    background-color: #1F2937;
+}
+
+.quote{
+    background-color: #e5e7eb;
+}
+
+.action{
+    background-color: #3882F6;
+}
+
+.logo{
+    color: #f9faf8;
+    font-size: 24px;
+}
+
+.header{
+    display:flex;
+    justify-content: space-between;
+    height: 32px;
+}
+
+.links{
+    display: flex;
+}
+
+.footer{
+    color: white;
+    display: flex;
+    justify-content: center;
+}
