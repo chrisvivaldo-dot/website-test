@@ -2,6 +2,7 @@ body{
     font-family: Roboto;
     display: flex;
     flex-direction: column;
+    justify-content: space-evenly;
 }
 
 a{
@@ -15,7 +16,9 @@ ul{
 
 button{
     cursor: pointer;
+    color: white;
     background-color: #3882F6;
+    border-radius: 8px;
 }
 
 .header,
@@ -26,10 +29,9 @@ button{
 
 .quote{
     background-color: #e5e7eb;
-}
-
-.action{
-    background-color: #3882F6;
+    padding: 64px;
+    align-items: center;
+    justify-content: center;
 }
 
 .logo{
@@ -47,8 +49,56 @@ button{
     display: flex;
 }
 
+.description{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 64px;
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 64px;
+}
+
+.images{
+    display: flex;
+    gap: 16px;
+}
+
+.images img{
+    width: 100px;
+    height: auto;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+}
+
+.action{
+    color: white;
+    background-color: #3882F6;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px;
+    border-radius: 8px;
+}
+
+.hero{
+    size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
 .footer{
     color: white;
     display: flex;
     justify-content: center;
+    margin-top: auto;
 }
